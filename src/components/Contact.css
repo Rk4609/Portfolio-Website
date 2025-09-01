@@ -1,0 +1,15 @@
+.contact{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 200px;
+    width: 100%;
+    flex-direction: column;
+    background-color: #f1f1f1;
+   margin-top: 50px;
+
+}
+
+.bold2{
+     color: #2c5fe1;
+}

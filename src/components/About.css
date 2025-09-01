@@ -1,0 +1,39 @@
+.Aboutdiv{
+         height: 200px;
+         /* justify-content: center; */
+     justify-content: space-between;
+
+         align-items:center;
+         display: flex;
+         flex-direction: column;
+         margin-top: 20px;
+         padding-top: 20px;
+
+}
+.aboutsection{
+     display: flex;
+     text-align: center;
+     padding-top: 25px;
+}
+.education{
+    height: 100px;
+    width: 100%;
+}
+
+.skill{
+    height: 100px;
+    width: 100%;
+}
+
+.learning{
+    height: 100px;
+    width: 100%;
+}
+
+.para{
+    padding-top: 20px;
+    /* width: 160vh; */
+}
+.bold{
+    color: #2c5fe1;
+}
